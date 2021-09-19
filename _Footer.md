@@ -16,5 +16,5 @@ ya
 # Expected Outcome
 
 # Reference
-[Kaggle RSNA-MICCAI Brain Tumor Radiogenomic Classification](https://www.kaggle.com/c/rsna-miccai-brain-tumor-radiogenomic-classification)
-Yi-Tin Liu, neurosurgeon in NTU Hospital
+* [Kaggle RSNA-MICCAI Brain Tumor Radiogenomic Classification](https://www.kaggle.com/c/rsna-miccai-brain-tumor-radiogenomic-classification)
+* Yi-Tin Liu, neurosurgeon in NTU Hospital
