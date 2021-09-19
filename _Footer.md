@@ -6,16 +6,25 @@ Given a training dataset of MRI image of GBM, train and tune a machine learning 
 
 # Background 
 
-## Diagnosis SOP
-
 ## NCCN Guideline for Glioblastoma pathology
 
-## Effect on Prognosis
-ya
+## Genetic Analysis
 
 # Previous Study
 
-# Proposed Method
+
+
+# Proposed Project Schedule and Milestones
+## Sprint 1 10/11 
+1. Find a powerful computing workstation
+2. Setup a proper environment
+3. Build a model from an existing project
+4. Use the model as a baseline
+5. Generate a automated testing script
+## Sprint 2 10/25
+## Sprint 3 11/08
+## Sprint 4 11/29
+## Sprint 5 12/08
 
 # Expected Outcome
 
