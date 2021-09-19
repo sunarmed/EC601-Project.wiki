@@ -8,8 +8,8 @@ no
 ## Effect on Prognosis
 ya
 
-#Previous Study
+# Previous Study
 
-#Proposed Method
+# Proposed Method
 
-#EXpected Outcome
+# Expected Outcome
