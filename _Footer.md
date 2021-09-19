@@ -15,16 +15,31 @@ Given a training dataset of MRI image of GBM, train and tune a machine learning 
 
 
 # Proposed Project Schedule and Milestones
-## Sprint 1 10/11 
+## Sprint 1 Due 10/11 
 1. Find a powerful computing workstation
 2. Setup a proper environment
 3. Build a model from an existing project
 4. Use the model as a baseline
 5. Generate a automated testing script
-## Sprint 2 10/25
-## Sprint 3 11/08
-## Sprint 4 11/29
-## Sprint 5 12/08
+
+## Sprint 2 Due 10/25
+1. Perturb the parameters and see its effect on the prediction 
+2. Plot a visual graph of the model accuracy and parameter space
+3. Collect other types of machine learning model
+4. Compare the advantages of each models
+
+## Sprint 3 Due 11/08
+1.
+2.
+3.
+
+## Sprint 4 Due 11/29
+1.
+2.
+
+## Sprint 5 Due 12/08
+1.
+2.
 
 # Expected Outcome
 
