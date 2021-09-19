@@ -1,8 +1,9 @@
 # Introduction 
-Glioblastoma (GBM), commonly known as malignant brain tumor, is a severe symptom of brain cancer. Its complete name is Glioblastoma Multiforme. Once diagnosed from radiology, the patience still need lengthy genetic tests before an effective treatment plan is made. GBM is deadly. While in average a patience cannot last more than a year, the few weeks of genetic analysis seems like a mental torture for both the doctors and the patience. This project aims at the acceleration of such decision. To be more specific, we want to recognize genome-type of a tumor from its Magnetic Resonance Imaging (MRI) image. A database of GBM image is collected from Kaggle Competition website[1]. 
+Glioblastoma (GBM), commonly known as malignant brain tumor, is a severe symptom of brain cancer. Its complete name is Glioblastoma Multiforme. Once diagnosed from radiology, the patience still need lengthy genetic tests before an effective treatment plan is made. GBM is deadly. While in average a patience cannot last more than a year, those few weeks of genetic analysis seems like a mental torture for both the doctors and the patience. This project aims at the acceleration of such decision. To be more specific, we want to recognize genome-type of a tumor from its Magnetic Resonance Imaging (MRI) image. A database of GBM image is collected from Kaggle Competition website[1]. 
 
 ## Problem Definition
 Given a training dataset of MRI image of GBM, train and tune a machine learning model to predict the MGMT genome-type of the tumor in a separated testing dataset, and finally submit the result. 
+
 # Background 
 
 ## Diagnosis SOP
@@ -20,4 +21,5 @@ ya
 
 # Reference
 * [1] [Kaggle RSNA-MICCAI Brain Tumor Radiogenomic Classification](https://www.kaggle.com/c/rsna-miccai-brain-tumor-radiogenomic-classification)
-* Yi-Tin Liu, neurosurgeon in NTU Hospital
+* [2] Yi-Tin Liu, neurosurgeon in NTU Hospital
+* [3] [Mayo Clinic's Introduction to Glioblastoma](https://www.mayoclinic.org/diseases-conditions/glioblastoma/cdc-20350148)
