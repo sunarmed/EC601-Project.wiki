@@ -1,11 +1,12 @@
-#Introduction 
+# Introduction 
+Glioblastoma, commonly known as malignant brain tumor, is a severe symptom of brain cancer. 
 
 ## Glioblastoma
 
 ## Diagnosis SOP
 
-## Traditional methods
-no
+## NCCN Guideline for Glioblastoma pathology
+
 ## Effect on Prognosis
 ya
 
