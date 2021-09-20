@@ -5,9 +5,13 @@ Glioblastoma (GBM), commonly known as malignant brain tumor, is a severe symptom
 Given a training dataset of MRI image of GBM, train and tune a machine learning model to predict the MGMT genome-type of the tumor in a separated testing dataset, and finally submit the result. 
 
 # Background 
+## Diagnosis and Prognosis
 
-## NCCN Guideline for Glioblastoma pathology
-
+According to NCCN(National Comprehensive Cancer Network) Guideline for Glioblastoma pathology (it's not a public document, but is reported by my friend, a neurosurgeon in Taiwan), once a glioblastoma case is confirmed, further analysis are suggested to determined adjuvant treatment. 
+* First, the age. if the patience is over 70 years of age, start the treatment using radiation therapy and chemotherapy.
+* Second, Karnofsky Performance Scale (KPS). KPS measures the physical functional impairment. If KPS point is below 60, an adjuvant treatment is fixed.
+* Third, the **genetic analysis of MGMT Promoter Status**. This is the last step of this category before the treatment plan is decided, and is the most time-consuming step. The now-existing fastest method is the kit made by Roche [4]. It takes 10 to 14 days to conclude the MGMT promoter analysis, and it may costs from $6000 to $10000. Other more affordable NGS (next generation sequencing) service (e.g. a genetic sequence company like SOFIVA [5] ) would take longer time.
+ 
 ## Genetic Analysis
 
 # Previous Study
@@ -47,3 +51,5 @@ Given a training dataset of MRI image of GBM, train and tune a machine learning 
 * [1] [Kaggle RSNA-MICCAI Brain Tumor Radiogenomic Classification](https://www.kaggle.com/c/rsna-miccai-brain-tumor-radiogenomic-classification)
 * [2] Yi-Tin Liu, neurosurgeon in NTU Hospital
 * [3] [Mayo Clinic's Introduction to Glioblastoma](https://www.mayoclinic.org/diseases-conditions/glioblastoma/cdc-20350148)
+* [4] [Tumor Profiling Kit by Roche ](https://rochesequencingstore.com/catalog/avenio-ctdna-expanded-kit-expanded-tumor-profiling/?fbclid=IwAR2e9YTXO4rkSyvaMuts47RUrdMWPpvksn3zIfRBKrDT51MEkTlhOKqyTVg)
+* [5] [SOFIVA Cancer Scan](https://www.sofivagenomics.com.tw/zh-tw/Product/2/4/item/72?fbclid=IwAR35fNSP843Am9LcD6D4Rw8dZAAIOtZTb25dW9WTHJLTLVyMffGsslQ8Knk)
