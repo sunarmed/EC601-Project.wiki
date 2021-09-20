@@ -10,12 +10,21 @@ Given a training dataset of MRI image of GBM, train and tune a machine learning 
 According to NCCN(National Comprehensive Cancer Network) Guideline for Glioblastoma pathology (it's not a public document, but is reported by my friend, a neurosurgeon in Taiwan), once a glioblastoma case is confirmed, further analysis are suggested to determined adjuvant treatment. 
 * First, the age. if the patience is over 70 years of age, start the treatment using radiation therapy and chemotherapy.
 * Second, Karnofsky Performance Scale (KPS). KPS measures the physical functional impairment. If KPS point is below 60, an adjuvant treatment is fixed.
-* Third, the **genetic analysis of MGMT Promoter Status**. This is the last step of this category before the treatment plan is decided, and is the most time-consuming step. The now-existing fastest method is the kit made by Roche [4]. It takes 10 to 14 days to conclude the MGMT promoter analysis, and it may costs from $6000 to $10000. Other more affordable NGS (next generation sequencing) service (e.g. a genetic sequence company like SOFIVA [5] ) would take longer time.
+* Third, the **genetic analysis of MGMT Promoter Status**. The neurosurgeon do the biopsy on the tumor and This is the last step of this category before the treatment plan is decided, and is the most time-consuming step. The now-existing fastest method is the kit made by Roche [4]. It takes 10 to 14 days to conclude the MGMT promoter analysis, and it may costs from $6000 to $10000. Other more affordable NGS (next generation sequencing) service (e.g. a genetic sequence company like SOFIVA [5] ) would take longer time.
+GBM patience will suffer headache, dizziness, memory loss, language degradation, recognition impaired, sense abnormal, limb paralyze, seizure, or even coma depending on the severity and it has about 70% mortality within a year if not properly treated. 
 
 ## Genetic Analysis
 * "MGMT (O^6-methylguanine-DNA methyltransferase) promoter methylation has become the most powerful molecular prognosticator in malignant gliomas"[6]
 * "The MGMT status has become a parameter for stratification of patients with glioma within clinical trials"[6]
-# Previous Study
+
+## Radiogenomics
+_Radiogenomics_ or _imaging genomics_ is the technique to find the relationship between imaging phenotypes (what physical features an organism shows) and genotypes (how the gene is encoded). The author of [7] states that although there are limitation in such scenarios, it will arguably play a significant role in cancer research. The true value of radiogenomics is to make decision with very limited or incomplete medical data. 
+
+# Expected Outcome
+This project serves the same goal as radiogenomics. 
+
+
+# Previous Work
 
 
 
@@ -46,7 +55,6 @@ According to NCCN(National Comprehensive Cancer Network) Guideline for Glioblast
 1.
 2.
 
-# Expected Outcome
 
 # Reference
 * [1] [Kaggle RSNA-MICCAI Brain Tumor Radiogenomic Classification](https://www.kaggle.com/c/rsna-miccai-brain-tumor-radiogenomic-classification)
@@ -55,3 +63,4 @@ According to NCCN(National Comprehensive Cancer Network) Guideline for Glioblast
 * [4] [Tumor Profiling Kit by Roche ](https://rochesequencingstore.com/catalog/avenio-ctdna-expanded-kit-expanded-tumor-profiling/?fbclid=IwAR2e9YTXO4rkSyvaMuts47RUrdMWPpvksn3zIfRBKrDT51MEkTlhOKqyTVg)
 * [5] [SOFIVA Cancer Scan](https://www.sofivagenomics.com.tw/zh-tw/Product/2/4/item/72?fbclid=IwAR35fNSP843Am9LcD6D4Rw8dZAAIOtZTb25dW9WTHJLTLVyMffGsslQ8Knk)
 * [6] [A review paper in Nature Review Neurology in 2009](https://www.nature.com/articles/nrneurol.2009.197?fbclid=IwAR0udeJXNe0yMyk2Eyl2xL1flhJ8ELeqWzzcfDHGgKRqHGJvVtIuyRIro0I)
+* [7] [Introduction to Radiogenomics](https://pubmed.ncbi.nlm.nih.gov/26250979/)
