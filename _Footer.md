@@ -29,7 +29,6 @@ The on/off of decisive factor, MGMT promoter status, is the only target to be cl
 A previous academic research "A fully automated artificial intelligence method for non-invasive, imaging-based identification of genetic alterations in glioblastomas" has demonstrated a feasible method to analyze GBM with machine learning technique. And its related gitbub is in the following link:
 https://github.com/charan223/Brain-Tumor-Segmentation-using-Topological-Loss
 
-
 # Proposed Project Schedule and Milestones
 ## Sprint 1 Due 10/11 
 1. Find a powerful computing workstation
@@ -39,24 +38,24 @@ https://github.com/charan223/Brain-Tumor-Segmentation-using-Topological-Loss
 5. Generate a automated testing script
 
 ## Sprint 2 Due 10/25
-1. Perturb the parameters and see its effect on the prediction 
-2. Plot a visual graph of the model accuracy and parameter space
-3. Collect other types of machine learning model
-4. Compare the advantages of each models
+1. Train the baseline model
+2. Make the baseline prediction
+3. Study MRI working principles
+4. Make reasonable perturbation on the parameters and see its effect on the prediction 
 
 ## Sprint 3 Due 11/08
-1.
-2.
-3.
+1. Plot a visual graph of the model accuracy and parameter space
+2. Collect other types of machine learning model
+3. Compare the advantages of each models
 
 ## Sprint 4 Due 11/29
-1.
-2.
+1. Possibly a new model structure
+2. Train this new model 
+3. Run prediction with the new model
 
 ## Sprint 5 Due 12/08
-1.
-2.
-
+1. Human eye inspection on fail cases
+2. Final Report
 
 # Reference
 * [1] [Kaggle RSNA-MICCAI Brain Tumor Radiogenomic Classification](https://www.kaggle.com/c/rsna-miccai-brain-tumor-radiogenomic-classification)
