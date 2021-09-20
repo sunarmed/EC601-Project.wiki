@@ -12,7 +12,7 @@ According to NCCN(National Comprehensive Cancer Network) Guideline for Glioblast
 * Second, Karnofsky Performance Scale (KPS). KPS measures the physical functional impairment. If KPS point is below 60, an adjuvant treatment is fixed.
 * Third, the **genetic analysis of MGMT Promoter Status**. The neurosurgeon do the biopsy on the tumor and This is the last step of this category before the treatment plan is decided, and is the most time-consuming step. The now-existing fastest method is the kit made by Roche [4]. It takes 10 to 14 days to conclude the MGMT promoter analysis, and it may costs from $6000 to $10000. Other more affordable NGS (next generation sequencing) service (e.g. a genetic sequence company like SOFIVA [5] ) would take longer time.
 
-GBM patience will suffer headache, dizziness, memory loss, language degradation, recognition impaired, sense abnormal, limb paralyze, seizure, or even coma depending on the severity and it has about 70% mortality within a year if not properly treated. 
+GBM patience will suffer headache, dizziness, memory loss, language degradation, recognition impaired, sense abnormal, limb paralyze, seizure, or even coma depending on the severity and it has about 70% mortality within a year if not properly treated. And of course, the later the treatment begin, the shorter the life expectancy will be.
 
 ## Genetic Analysis
 * "MGMT (O^6-methylguanine-DNA methyltransferase) promoter methylation has become the most powerful molecular prognosticator in malignant gliomas"[6]
@@ -22,7 +22,9 @@ GBM patience will suffer headache, dizziness, memory loss, language degradation,
 _Radiogenomics_ or _imaging genomics_ is the technique to find the relationship between imaging phenotypes (what physical features an organism shows) and genotypes (how the gene is encoded). The author of [7] states that although there are limitation in such scenarios, it will arguably play a significant role in cancer research. The true value of radiogenomics is to make decision with very limited or incomplete medical data. 
 
 # Expected Outcome
-This project serves the same goal as radiogenomics. 
+This project serves the same goal as radiogenomics. We want to help doctors make decision with MRI image only, without lengthy genetic analysis. Hopefully, the prediction of single MRI image will take less than a minutes. And a good prediction precision will surely 
+
+The on/off of decisive factor, MGMT promoter status, is the only target to be classified. 
 
 
 # Previous Work
