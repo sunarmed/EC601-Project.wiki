@@ -15,6 +15,7 @@ According to NCCN(National Comprehensive Cancer Network) Guideline for Glioblast
 GBM patience will suffer headache, dizziness, memory loss, language degradation, recognition impaired, sense abnormal, limb paralyze, seizure, or even coma depending on the severity and it has about 70% mortality within a year if not properly treated. And of course, the later the treatment begin, the shorter the life expectancy will be.
 
 ## Genetic Analysis
+A diagnosis is incomplete without genetic analysis.  
 * "MGMT (O^6-methylguanine-DNA methyltransferase) promoter methylation has become the most powerful molecular prognosticator in malignant gliomas"[6]
 * "The MGMT status has become a parameter for stratification of patients with glioma within clinical trials"[6]
 
@@ -22,8 +23,8 @@ GBM patience will suffer headache, dizziness, memory loss, language degradation,
 _Radiogenomics_ or _imaging genomics_ is the technique to find the relationship between imaging phenotypes (what physical features an organism shows) and genotypes (how the gene is encoded). The author of [7] states that although there are limitation in such scenarios, it will arguably play a significant role in cancer research. The true value of radiogenomics is to make decision with very limited or incomplete medical data. 
 
 # Expected Outcome
-This project serves the same goal as radiogenomics. We want to help doctors make decision with MRI image only, without lengthy genetic analysis. Hopefully, the prediction of single MRI image will take less than a minutes. And a high prediction accuracy will surely prolong patience's life.
-The on/off of decisive factor, MGMT promoter status, is the only target to be classified. So random guess is 50%. I Hope to reach at least 90% accuracy. 
+This project serves the same goal as radiogenomics. We want to help doctors make decision with MRI image only, without complicated genetic analysis. Hopefully, the prediction of single MRI image will take less than a minutes. And a high prediction accuracy will surely prolong patience's lifespan.
+The on/off of the decisive factor, MGMT promoter status, is the only target to be classified. So random guess is 50%. I Hope to reach at least 90% accuracy. 
 
 # Previous Work
 A previous academic research "A fully automated artificial intelligence method for non-invasive, imaging-based identification of genetic alterations in glioblastomas" has demonstrated a feasible method to analyze GBM with machine learning technique. And its related gitbub is in the following link:
