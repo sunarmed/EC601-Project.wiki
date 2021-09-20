@@ -1,5 +1,5 @@
 # Introduction 
-Glioblastoma (GBM), commonly known as malignant brain tumor[3], is a severe symptom of brain cancer. Its complete name is Glioblastoma Multiforme. Once diagnosed from radiology, the patience still need lengthy genetic tests before an effective treatment plan is made. GBM is deadly. While in average a patience cannot last more than a year, those few weeks of genetic analysis seems like a mental torture for both the doctors and the patience. This project aims at the acceleration of such decision. To be more specific, we want to recognize genome-type of a tumor from its Magnetic Resonance Imaging (MRI) image. A database of GBM image is collected from Kaggle Competition website[1]. 
+Glioblastoma (GBM), commonly known as malignant brain tumor[3], is a severe symptom of brain cancer. Its complete name is Glioblastoma Multiforme. Once diagnosed from radiology, the patient still need lengthy genetic tests before an effective treatment plan is made. GBM is deadly. While in average a patient cannot last more than a year, those few weeks of genetic analysis seems like a mental torture for both the doctors and the patient. This project aims at the acceleration of such decision. To be more specific, we want to recognize genome-type of a tumor from its Magnetic Resonance Imaging (MRI) image. A database of GBM image is collected from Kaggle Competition website[1]. 
 
 ## Problem Definition
 Given a training dataset of MRI image of GBM, train and tune a machine learning model to predict the MGMT genome-type of the tumor in a separated testing dataset, and finally submit the result. 
@@ -8,11 +8,11 @@ Given a training dataset of MRI image of GBM, train and tune a machine learning 
 ## Diagnosis and Prognosis
 
 According to NCCN (National Comprehensive Cancer Network) Guideline for Glioblastoma pathology (it's not a public document, but is reported by my friend, a neurosurgeon in Taiwan), once a glioblastoma case is confirmed, further analysis are suggested to determined adjuvant treatment. 
-* First, the age. if the patience is over 70 years of age, start the treatment using radiation therapy and chemotherapy.
+* First, the age. if the patient is over 70 years of age, start the treatment using radiation therapy and chemotherapy.
 * Second, Karnofsky Performance Scale (KPS). KPS measures the physical functional impairment. If KPS point is below 60, an adjuvant treatment is fixed.
 * Third, the **genetic analysis of MGMT Promoter Status**. The neurosurgeon do the biopsy on the tumor and This is the last step of this category before the treatment plan is decided, and is the most time-consuming step. The now-existing fastest method is the kit made by Roche [4]. It takes 10 to 14 days to conclude the MGMT promoter analysis, and it may cost from $6000 to $10000. Other more affordable NGS (next generation sequencing) service (e.g. a genetic sequence company like SOFIVA [5] ) would take longer time.
 
-GBM patience will suffer headache, dizziness, memory loss, language degradation, recognition impaired, sense abnormal, limb paralyze, seizure, or even coma depending on the severity and it has about 70% mortality within a year if not properly treated. And of course, the later the treatment begin, the shorter the life expectancy will be.
+GBM patients will suffer headache, dizziness, memory loss, language degradation, recognition impaired, sense abnormal, limb paralyze, seizure, or even coma depending on the severity and it has about 70% mortality within a year if not properly treated. And of course, the later the treatment begin, the shorter the life expectancy will be.
 
 ## Genetic Analysis
 A diagnosis is incomplete without genetic analysis.  
@@ -23,7 +23,7 @@ A diagnosis is incomplete without genetic analysis.
 _Radiogenomics_ or _imaging genomics_ is the technique to find the relationship between imaging phenotypes (what physical features an organism shows) and genotypes (how the gene is encoded). The author of [7] states that although there are limitation in such scenarios, it will arguably play a significant role in cancer research. The true value of radiogenomics is to make decision with very limited or incomplete medical data. 
 
 # Expected Outcome
-This project serves the same goal as radiogenomics. We want to help doctors make decision with MRI image only, without complicated genetic analysis. Hopefully, the prediction of single MRI image will take less than a minutes. And a high prediction accuracy will surely prolong patience's lifespan.
+This project serves the same goal as radiogenomics. We want to help doctors make decision with MRI image only, without complicated genetic analysis. Hopefully, the prediction of single MRI image will take less than a minutes. And a high prediction accuracy will surely prolong patient's lifespan.
 The on/off of the decisive factor, MGMT promoter status, is the only target to be classified. So random guess is 50%. I Hope to reach at least 90% accuracy. 
 
 # Previous Work
