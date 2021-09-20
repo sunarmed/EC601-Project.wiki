@@ -22,13 +22,12 @@ GBM patience will suffer headache, dizziness, memory loss, language degradation,
 _Radiogenomics_ or _imaging genomics_ is the technique to find the relationship between imaging phenotypes (what physical features an organism shows) and genotypes (how the gene is encoded). The author of [7] states that although there are limitation in such scenarios, it will arguably play a significant role in cancer research. The true value of radiogenomics is to make decision with very limited or incomplete medical data. 
 
 # Expected Outcome
-This project serves the same goal as radiogenomics. We want to help doctors make decision with MRI image only, without lengthy genetic analysis. Hopefully, the prediction of single MRI image will take less than a minutes. And a good prediction precision will surely 
-
-The on/off of decisive factor, MGMT promoter status, is the only target to be classified. 
-
+This project serves the same goal as radiogenomics. We want to help doctors make decision with MRI image only, without lengthy genetic analysis. Hopefully, the prediction of single MRI image will take less than a minutes. And a high prediction accuracy will surely prolong patience's life.
+The on/off of decisive factor, MGMT promoter status, is the only target to be classified. So random guess is 50%. I Hope to reach at least 90% accuracy. 
 
 # Previous Work
-
+A previous academic research "A fully automated artificial intelligence method for non-invasive, imaging-based identification of genetic alterations in glioblastomas" has demonstrated a feasible method to analyze GBM with machine learning technique. And its related gitbub is in the following link:
+https://github.com/charan223/Brain-Tumor-Segmentation-using-Topological-Loss
 
 
 # Proposed Project Schedule and Milestones
@@ -67,3 +66,5 @@ The on/off of decisive factor, MGMT promoter status, is the only target to be cl
 * [5] [SOFIVA Cancer Scan](https://www.sofivagenomics.com.tw/zh-tw/Product/2/4/item/72?fbclid=IwAR35fNSP843Am9LcD6D4Rw8dZAAIOtZTb25dW9WTHJLTLVyMffGsslQ8Knk)
 * [6] [A review paper in Nature Review Neurology in 2009](https://www.nature.com/articles/nrneurol.2009.197?fbclid=IwAR0udeJXNe0yMyk2Eyl2xL1flhJ8ELeqWzzcfDHGgKRqHGJvVtIuyRIro0I)
 * [7] [Introduction to Radiogenomics](https://pubmed.ncbi.nlm.nih.gov/26250979/)
+* [8] [GBM pathology](http://www2.cmu.edu.tw/~cmcmd/ctanatomy/clinical/gbm.html?fbclid=IwAR2tffACzHEfmYho-FFP2zJTmVeS_etdhSyoeD9vlljYBfrPPY2TS_N2mRU)
+* [9] [A report on GBM in Health Magazine](https://www.commonhealth.com.tw/blog/2984)
