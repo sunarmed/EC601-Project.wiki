@@ -7,7 +7,7 @@ Given a training dataset of MRI image of GBM, train and tune a machine learning 
 # Background 
 ## Diagnosis and Prognosis
 
-According to NCCN (National Comprehensive Cancer Network) Guideline for Glioblastoma pathology (it's not a public document, but is reported by my friend, a neurosurgeon in Taiwan), once a glioblastoma case is confirmed, further analysis are suggested to determined adjuvant treatment. 
+According to NCCN (National Comprehensive Cancer Network) Guideline for Glioblastoma pathology (it's not a public document, but is reported by my friend, a neurosurgeon in Taiwan), once a glioblastoma case is confirmed, further analysis are suggested to determine adjuvant treatment. 
 * First, the age. if the patient is over 70 years of age, start the treatment using radiation therapy and chemotherapy.
 * Second, Karnofsky Performance Scale (KPS). KPS measures the physical functional impairment. If KPS point is below 60, an adjuvant treatment is fixed.
 * Third, the **genetic analysis of MGMT Promoter Status**. The neurosurgeon do the biopsy on the tumor and apply genetic sequencing on the sample. This is the last step of this category before the treatment plan is decided, and is the most time-consuming step. The now-existing fastest method is the kit made by Roche [4]. It takes 10 to 14 days to conclude the MGMT promoter analysis, and it may cost from $6000 to $10000. Other more affordable NGS (next generation sequencing) service (e.g. a genetic sequence company like SOFIVA [5] ) would take longer time.
