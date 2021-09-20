@@ -13,7 +13,8 @@ According to NCCN(National Comprehensive Cancer Network) Guideline for Glioblast
 * Third, the **genetic analysis of MGMT Promoter Status**. This is the last step of this category before the treatment plan is decided, and is the most time-consuming step. The now-existing fastest method is the kit made by Roche [4]. It takes 10 to 14 days to conclude the MGMT promoter analysis, and it may costs from $6000 to $10000. Other more affordable NGS (next generation sequencing) service (e.g. a genetic sequence company like SOFIVA [5] ) would take longer time.
 
 ## Genetic Analysis
-"MGMT (O^6-methylguanine-DNA methyltransferase) promoter methylation has become the most powerful molecular prognosticator in malignant gliomas"[6]
+* "MGMT (O^6-methylguanine-DNA methyltransferase) promoter methylation has become the most powerful molecular prognosticator in malignant gliomas"[6]
+* "The MGMT status has become a parameter for stratification of patients with glioma within clinical trials"[6]
 # Previous Study
 
 
